@@ -1,3 +1,0 @@
-[submodule "thirdparty/LoraCore"]
-	path = thirdparty/LoraCore
-	url = https://github.com/byhat/LoRaCore.git
